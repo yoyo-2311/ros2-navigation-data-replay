@@ -155,7 +155,7 @@ The robot geometry and academy mesh came from Youssef Sameh’s earlier Obstacle
 
 The course archive `Final_Projec_Needed_Files.zip` supplied the recorder and replay starters. The recorder uses the starter’s odometry callback, periodic sampling, quaternion conversion and CSV layout, with recording services for the dashboard. The replay completes the starter’s velocity publisher, pose subscriber and timer, and uses its pose-feedback waypoint approach with the project’s startup delay, canvas scaling and final heading.
 
-Codex assisted with project structure, recorder and replay integration, and Qt dashboard development. The SLAM mapping, navigation and replay demos were recorded by Youssef Sameh.
+Codex assisted with the Qt dashboard. The SLAM mapping, navigation and replay demos were recorded by Youssef Sameh.
 
 ## Verification
 
