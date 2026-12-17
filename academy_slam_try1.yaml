@@ -1,0 +1,7 @@
+image: academy_slam_try1.pgm
+mode: trinary
+resolution: 0.050
+origin: [-16.901, -5.749, 0]
+negate: 0
+occupied_thresh: 0.65
+free_thresh: 0.196

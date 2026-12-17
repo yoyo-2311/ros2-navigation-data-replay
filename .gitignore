@@ -1,0 +1,7 @@
+/build/
+/install/
+/log/
+__pycache__/
+*.pyc
+/navigation_run.csv
+/slam_navigation_run.csv

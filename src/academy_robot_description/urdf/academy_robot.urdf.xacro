@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+
+<robot name="academy_robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <xacro:include filename="$(find academy_robot_description)/urdf/material.xacro"/>
+  <xacro:include filename="$(find academy_robot_description)/urdf/academy_robot_mobile_base.xacro"/>
+  <xacro:include filename="$(find academy_robot_description)/urdf/lidar.xacro"/>
+  <xacro:include filename="$(find academy_robot_description)/urdf/academy_robot_gazebo.xacro"/>
+
+</robot>
