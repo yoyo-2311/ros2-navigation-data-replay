@@ -10,7 +10,7 @@ A ROS 2 Jazzy project for navigating a simulated robot through the Edges Academy
 
 - [SLAM mapping — 60-second highlight](screen_records/01-slam-mapping.mp4)
 - [Nav2 navigation and live Qt dashboard — 60-second highlight](screen_records/02-navigation.mp4)
-- [Recorded path in Turtlesim](screen_records/03-turtlesim-replay.mp4)
+- [Recorded path in Turtlesim — 60-second highlight](screen_records/03-turtlesim-replay.mp4)
 
 ## Packages
 
