@@ -6,8 +6,10 @@ A ROS 2 Jazzy project for navigating a simulated robot through the Edges Academy
 
 ## Demo recordings
 
-- [SLAM and keyboard driving](screen_records/01-slam-mapping.mp4)
-- [Navigation on the SLAM map](screen_records/02-navigation.mp4)
+[Watch the demonstrations and read the portfolio case study](https://yoyo-2311.github.io/portfolio/navigation-replay.html#project-videos).
+
+- [SLAM mapping — 60-second highlight](screen_records/01-slam-mapping.mp4)
+- [Nav2 navigation and live Qt dashboard — 60-second highlight](screen_records/02-navigation.mp4)
 - [Recorded path in Turtlesim](screen_records/03-turtlesim-replay.mp4)
 
 ## Packages
